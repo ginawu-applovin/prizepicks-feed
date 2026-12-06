@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "fetched_at": "2026-12-06T16:24:59.113Z",
+  "expires_at": "2026-12-06T17:09:59.113Z",
+  "sports": [
+    {
+      "league": "NBA",
+      "label": "NBA",
+      "matchups": 4,
+      "picks": 57,
+      "file": "nba.json"
+    }
+  ]
+}
