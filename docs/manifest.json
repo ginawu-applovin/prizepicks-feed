@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "fetched_at": "2026-12-19T21:07:30.721Z",
+  "expires_at": "2026-12-19T21:52:30.721Z",
+  "sports": [
+    {
+      "league": "NBA",
+      "label": "NBA",
+      "matchups": 1,
+      "picks": 13,
+      "file": "nba.json"
+    },
+    {
+      "league": "NFL",
+      "label": "NFL",
+      "matchups": 1,
+      "picks": 18,
+      "file": "nfl.json"
+    },
+    {
+      "league": "CFB",
+      "label": "COLLEGE FOOTBALL",
+      "matchups": 5,
+      "picks": 57,
+      "file": "cfb.json"
+    }
+  ]
+}
