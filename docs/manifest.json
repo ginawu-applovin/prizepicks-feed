@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "fetched_at": "2027-01-02T19:13:44.611Z",
+  "expires_at": "2027-01-02T19:58:44.611Z",
+  "sports": [
+    {
+      "league": "NBA",
+      "label": "NBA",
+      "matchups": 2,
+      "picks": 22,
+      "file": "nba.json"
+    },
+    {
+      "league": "NFL",
+      "label": "NFL",
+      "matchups": 1,
+      "picks": 18,
+      "file": "nfl.json"
+    },
+    {
+      "league": "CFB",
+      "label": "COLLEGE FOOTBALL",
+      "matchups": 3,
+      "picks": 43,
+      "file": "cfb.json"
+    },
+    {
+      "league": "TENNIS",
+      "label": "TENNIS",
+      "matchups": 6,
+      "picks": 20,
+      "file": "tennis.json"
+    }
+  ]
+}
